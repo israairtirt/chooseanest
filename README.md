@@ -1,8 +1,8 @@
-# StayNest — live demo
+# ChooseANest — live demo
 
-**https://israairtirt.github.io/staynest/**
+**https://israairtirt.github.io/chooseanest/**
 
-A clickable prototype of StayNest, a booking marketplace for rooms, studios, furnished flats and student housing in Barcelona, Madrid and Valencia. It covers guests, owners and the admin dashboard, in English, Spanish and Arabic (RTL), with prices in EUR or USD.
+A clickable prototype of ChooseANest (formerly StayNest), a booking marketplace for rooms, studios, furnished flats and student housing in Barcelona, Madrid and Valencia. It covers guests, owners and the admin dashboard, in English, Spanish and Arabic (RTL), with prices in EUR or USD.
 
 - Use the orange **Demo** tab on the side of the screen to switch persona (guest, owner, admin), move the demo clock, or open the email outbox.
 - Every demo account uses the password `demo1234`. Test cards: `4242 4242 4242 4242` works, `4000 0000 0000 0002` is declined.
